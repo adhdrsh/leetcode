@@ -7,11 +7,11 @@ Problem statements belong to LeetCode, so each entry links to the problem instea
 ## Progress
 
 <!-- table:start -->
-**0 solved**: 0 easy, 0 medium, 0 hard
+**1 solved**: 1 easy, 0 medium, 0 hard
 
 | # | Problem | Difficulty | Pattern | Files |
 |---|---|---|---|---|
-
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays & Hashing | [solution](0001-two-sum/solution.py) · [notes](0001-two-sum/notes.md) |
 <!-- table:end -->
 
 ## Adding a problem
