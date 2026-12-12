@@ -17,7 +17,7 @@ Problem statements belong to LeetCode, so each entry links to the problem instea
 ## Adding a problem
 
 ```bash
-python lc.py 49 group-anagrams medium "Arrays & Hashing"
+python3 lc.py 49 group-anagrams medium "Arrays & Hashing"
 ```
 
-This makes `0049-group-anagrams/` with a `solution.py` and a `notes.md` to fill in, and adds the problem to the table above. The slug is the part of the problem's URL after `/problems/`. Once it's solved and the notes are written, the script prints the commit command to run. `python lc.py --readme` rebuilds the table after editing notes by hand.
+This makes `0049-group-anagrams/` with a `solution.py` and a `notes.md` to fill in, and adds the problem to the table above. The slug is the part of the problem's URL after `/problems/`. Once it's solved and the notes are written, the script prints the commit command to run. `python3 lc.py --readme` rebuilds the table after editing notes by hand.

@@ -1,7 +1,7 @@
 """Start a new LeetCode problem and keep the README's progress table up to date.
 
-    python lc.py 49 group-anagrams medium "Arrays & Hashing"
-    python lc.py --readme
+    python3 lc.py 49 group-anagrams medium "Arrays & Hashing"
+    python3 lc.py --readme
 
 The first form makes a folder like 0049-group-anagrams/ with a solution.py and a
 notes.md to fill in, then rebuilds the README table. The second only rebuilds
